@@ -1,0 +1,8 @@
+{
+    "Demographic parity difference": 0.09657,
+    "Equalized odds difference": 0.15831,
+    "Female recall": 0.34944,
+    "Male recall": 0.50775,
+    "Female FPR": 0.08838,
+    "Male FPR": 0.16873
+}

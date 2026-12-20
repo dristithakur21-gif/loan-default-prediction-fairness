@@ -1,0 +1,12 @@
+# Raw datasets
+Data/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment files
+.env
